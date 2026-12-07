@@ -35,4 +35,3 @@ try {
         "message" => "Gagal mengambil data: " . $e->getMessage()
     ]);
 }
-?>
