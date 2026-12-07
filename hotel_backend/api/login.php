@@ -19,7 +19,6 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// Sesuaikan path ini dengan letak file database.php kamu
 require_once __DIR__ . '/../config/database.php';
 
 $input = json_decode(file_get_contents('php://input'), true);
