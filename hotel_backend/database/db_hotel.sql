@@ -62,11 +62,12 @@ CREATE TABLE booking_items (
     FOREIGN KEY (kamar_id) REFERENCES kamar(id) ON DELETE CASCADE
 );
 
---DATABASE AWAL
+-- DATABASE AWAL
+
 
 INSERT INTO users (nama, email, nomor_telp, sandi, hak) VALUES
 ('KelompokKeren', 'KelompokKeren@hotel.com', '0812345678', 'KelompokKeren123', 'admin'),
-('TestUser1', 'testuser1@test.com', '0811111111', 'testuser1', 'user');
+('TestUser1', 'testuser1@test.com', '0811111111', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'user');
 
 INSERT INTO lokasi (nama_kota) VALUES
 ('Jakarta'), ('Surabaya'), ('Yogyakarta');
