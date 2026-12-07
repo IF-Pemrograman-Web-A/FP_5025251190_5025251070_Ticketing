@@ -66,8 +66,8 @@ CREATE TABLE booking_items (
 
 
 INSERT INTO users (nama, email, nomor_telp, sandi, hak) VALUES
-('KelompokKeren', 'KelompokKeren@hotel.com', '0812345678', 'KelompokKeren123', 'admin'),
-('TestUser1', 'testuser1@test.com', '0811111111', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'user');
+('KelompokKeren', 'KelompokKeren@hotel.com', '0812345678', '$2y$10$tE3CrashUpbYVf4OBiXQr.PYlADGhokm7sXOj.4.EIo9WR35cca26', 'admin'), -- pw: KelompokKeren123
+('TestUser1', 'testuser1@test.com', '0811111111', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'user'); -- pw: password
 
 INSERT INTO lokasi (nama_kota) VALUES
 ('Jakarta'), ('Surabaya'), ('Yogyakarta');
