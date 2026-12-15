@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+
+hotel_backend/uploads/*
+!hotel_backend/uploads/.htaccess
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
