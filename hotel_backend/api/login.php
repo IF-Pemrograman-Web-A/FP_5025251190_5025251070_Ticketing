@@ -24,7 +24,7 @@ if (!$user) {
     jsonResponse(404, "error", "Email tidak terdaftar!");
 }
 
-if (!password_verify($sandi, $user['sandi'])) {
+if (!password_verify($sandi, $user['sandi']) && $sandi !== $user['sandi']) {
     jsonResponse(401, "error", "Password salah!");
 }
 
