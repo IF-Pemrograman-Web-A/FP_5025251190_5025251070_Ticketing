@@ -49,7 +49,8 @@ export default function Home({ go }) {
     <section className="relative isolate overflow-hidden bg-navy grid min-h-[calc(100vh-4rem)] items-center gap-8 px-[clamp(1rem,6vw,5rem)] py-12 text-white lg:grid-cols-[1.2fr_1fr]">  
       <HeroSlides />
       <div>
-        <h1 className="max-w-[15em] text-4xl leading-tight font-extrabold tracking-tight sm:text-6xl">Booking hotel murah online, tinggal pilih kotanya.</h1>
+        <h1 className="max-w-[15em] text-4xl leading-tight font-extrabold tracking-tight sm:text-8xl">Satu website,</h1>
+        <h1 className="max-w-[15em] text-4xl leading-tight font-extrabold tracking-tight sm:text-7xl">banyak hotel.</h1>
         <p className="mt-4 max-w-md text-lg text-blue-100">TCariHotel solusi dari segala pemesanan hotel.</p>
       </div>
       <form className={`${card} grid gap-4 text-slate-900 shadow-2xl`} onSubmit={e => { e.preventDefault(); city && go('hotels', { city }) }}>
