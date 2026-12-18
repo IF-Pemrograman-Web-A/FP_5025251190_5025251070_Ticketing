@@ -30,7 +30,6 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url)
 
-  // Biarkan Vite HMR / module dev lewat tanpa cache
   if (
     url.origin === self.location.origin &&
     (url.pathname.startsWith('/src/') ||
