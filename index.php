@@ -1,5 +1,6 @@
 <?php
 require_once 'hotel_backend/config/database.php';
+readfile (__DIR__ . 'hotel_frontend/dist/index.html');
 
 $stmt = $pdo->query("SELECT nama FROM hotel LIMIT 1");
 $hotel = $stmt->fetch();
