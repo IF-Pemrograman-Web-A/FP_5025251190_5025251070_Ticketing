@@ -12,8 +12,15 @@ import Admin from './pages/Admin'
 export default function App() {
   const [user, setUser] = useState(null)
   const [ready, setReady] = useState(false)
-  const [page, setPage] = useState({ name: 'home' })
-  const go = (name, extra = {}) => { setPage({ name, ...extra }); window.scrollTo(0, 0) }
+  const [page, setPage] = useState(() => {
+  try { return JSON.parse(sessionStorage.getItem('page')) || { name: 'home' } } catch { return { name: 'home' } }
+  })
+  const go = (name, extra = {}) => {
+    const p = { name, ...extra }
+    sessionStorage.setItem('page', JSON.stringify(p))
+    setPage(p)
+    window.scrollTo(0, 0)
+  }
 
   useEffect(() => { api.me().then(setUser).catch(() => setUser(null)).finally(() => setReady(true)) }, [])
 
