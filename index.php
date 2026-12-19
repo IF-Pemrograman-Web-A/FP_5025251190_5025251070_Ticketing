@@ -1,5 +1,5 @@
 <?php
-require_once 'config/database.php';
+require_once 'hotel_backend/config/database.php';
 
 $stmt = $pdo->query("SELECT nama FROM hotel LIMIT 1");
 $hotel = $stmt->fetch();
