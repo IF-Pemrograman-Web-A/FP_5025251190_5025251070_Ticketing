@@ -301,3 +301,6 @@ FP_5025251190_5025251070_Ticketing/
 
 ## Video Demo
 https://drive.google.com/file/d/1YPgAq3ntCP4ZP8Q-RTCxOdwP7tRJiSZg/view?usp=sharing
+
+## Penggunaan AI
+Memakai Claude (https://claude.ai/share/25b76156-31f0-4008-9b46-8914d8921474)
