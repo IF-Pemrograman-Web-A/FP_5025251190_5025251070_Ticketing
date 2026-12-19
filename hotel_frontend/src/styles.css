@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --color-brand: #2f6bf0;
+  --color-navy: #0f2a6b;
+  --color-sun: #ffd23f;
+}
+
+body { @apply bg-slate-100 text-slate-900 antialiased; }
+:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 2px; }
