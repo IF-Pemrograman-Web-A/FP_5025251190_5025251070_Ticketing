@@ -1,9 +1,5 @@
 # FP_5025251190_5025251070_Ticketing
 
-> Aplikasi web pencarian dan pemesanan kamar hotel di Jakarta, Surabaya, dan Yogyakarta.
-
-Final Project Pemrograman Web, Institut Teknologi Sepuluh Nopember.
-
 | | |
 |---|---|
 | Kelompok | Pandutama Putra Difira - 5025251070<br>Sayyid Faiz Al Izzuddin - 5025251190 |
