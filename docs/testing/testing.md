@@ -32,3 +32,5 @@
     | Offline | Memilih hotel | Sistem dapat membuka hotel yang sudah dikunjungi saat masih online |
     | Offline | Memilih hotel yang belum dikunjungi saat masih online | Sistem memberikan peringatan `Offline. Coba lagi saat koneksi tersedia` |
     | Offline | Memesan kamar | Tidak dapat memesan kamar dalam keadaan offline |
+    | Semua Halaman | Refresh | Selalu kembali ke home |
+    | Semua Halaman (FIXED) | Refresh | Tetap dihalaman saat refresh |
