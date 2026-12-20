@@ -28,7 +28,7 @@ $getEnvValue = static function (string $key, string $default = ''): string {
 };
 $host = $getEnvValue('DB_HOST', 'localhost');
 $port = $getEnvValue('DB_PORT', '3306');
-$dbname = $getEnvValue('DB_NAME', 'todo');
+$dbname = $getEnvValue('DB_NAME', 'db_hotel');
 $username = $getEnvValue('DB_USER', 'root');
 $password = $getEnvValue('DB_PASS', 'admin');
 try {
